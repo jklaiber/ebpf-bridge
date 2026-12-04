@@ -4,7 +4,7 @@
 # the whole toolchain (Go, clang/libbpf for the BPF program, protoc,
 # golangci-lint) works the same on Linux and macOS (amd64 and arm64).
 # Pinned by digest for reproducible builds; Dependabot keeps it up to date.
-FROM golang:1.26-trixie@sha256:f9e99477a80ccd7adfb69780510b22c7249ce9169885f18aa762cd886e75e018
+FROM golang:1.27-trixie@sha256:0265811751813d84b20ece57dc7af6c2f9832595c5e8dc3d138f05aca9f9bf28
 
 ARG DEBIAN_FRONTEND=noninteractive
 RUN apt-get update \
