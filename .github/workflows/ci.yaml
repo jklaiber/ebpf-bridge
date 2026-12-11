@@ -101,7 +101,7 @@ jobs:
       - name: Build test binaries
         run: make e2e-build
       - name: Run e2e tests in a VM
-        uses: cilium/little-vm-helper@003bc00af42bdd704e8b0505dc47d571081a233a # v0.0.34
+        uses: cilium/little-vm-helper@fc2d453af4bd06dabf69db583d5dcf1df7918928 # v0.0.35
         with:
           test-name: e2e-${{ matrix.kernel }}
           image-version: ${{ matrix.kernel }}-${{ env.LVH_IMAGE_DATE }}
